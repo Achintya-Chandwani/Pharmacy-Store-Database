@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# PostgreSQL local artifacts
+*.log
+pgdata/
+
+# Environment variables (if you add DB credentials later)
+.env
